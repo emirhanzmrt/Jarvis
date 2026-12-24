@@ -1,0 +1,39 @@
+{
+  "name": "jarvis",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/halilozat/jarvis"
+  },
+  "type": "module",
+  "scripts": {
+    "guncelle": "node scripts/guncelle.mjs",
+    "setup": "node scripts/kurulum.mjs --evet --yalniz-kur",
+    "dev": "node scripts/dev.mjs",
+    "kur": "node scripts/kurulum.mjs",
+    "baslat": "node scripts/kurulum.mjs --baslat",
+    "test:kurulum": "node scripts/kurulum/teshis.test.mjs",
+    "build": "npm --prefix web run build",
+    "start": "npm run build && npm --prefix server start",
+    "test": "npm --prefix server run test",
+    "models": "npm --prefix server run models",
+    "voices": "npm --prefix server run voices",
+    "el-modeli": "node scripts/el-modeli.mjs",
+    "test:kitap": "server/node_modules/.bin/tsx web/src/lib/bookCommands.test.ts && server/node_modules/.bin/tsx web/src/hands/ayna.test.ts && server/node_modules/.bin/tsx server/src/kutuOturt-test.ts && npm --prefix server run -s test:kitaplik",
+    "test:haber": "npm --prefix server run -s test:haber && server/node_modules/.bin/tsx web/src/hands/news/commands.test.ts && server/node_modules/.bin/tsx web/src/hands/news/gestures.test.ts",
+    "test:uzay": "server/node_modules/.bin/tsx web/src/hands/space/commands.test.ts && npm run -s test:lab",
+    "test:lab": "server/node_modules/.bin/tsx web/src/hands/space/physics.test.ts && server/node_modules/.bin/tsx web/src/hands/space/life.test.ts && server/node_modules/.bin/tsx web/src/hands/space/extra/moonHole.test.ts",
+    "test:gok": "server/node_modules/.bin/tsx web/src/sky/sky.test.ts && server/node_modules/.bin/tsx server/src/gok-test.ts",
+    "test:bekci": "npm --prefix server run -s test:bekci",
+    "test:ultron": "npm --prefix server run -s test:ultron && server/node_modules/.bin/tsx web/src/ultron/ultron.test.ts",
+    "ultron:kayit": "npm --prefix server run -s ultron:kayit --",
+    "ultron:sinirlar": "node scripts/ultron-sinirlar.mjs",
+    "ultron:detay": "node scripts/ultron-detay.mjs",
+    "test:sahne": "npm --prefix server run -s test:sahne && server/node_modules/.bin/tsx web/src/sahne/sahne.test.ts",
+    "test:toplanti": "npm --prefix server run -s test:toplanti && server/node_modules/.bin/tsx web/src/toplanti/komutlar.test.ts && server/node_modules/.bin/tsx web/src/toplanti/canli.test.ts",
+    "test:guc": "npm --prefix server run -s test:guc",
+    "test:guc:birim": "npm --prefix server run -s test:guc:birim && server/node_modules/.bin/tsx web/src/lib/guc.test.ts",
+    "test:atolye": "server/node_modules/.bin/tsx server/src/atolye-test.ts && server/node_modules/.bin/tsx web/src/lib/atolye.test.ts",
+    "test:ekran": "server/node_modules/.bin/tsx server/src/ekran-test.ts && server/node_modules/.bin/tsx server/src/gundem-test.ts && server/node_modules/.bin/tsx web/src/lib/ekran.test.ts && server/node_modules/.bin/tsx web/src/lib/gundem.test.ts"
+  }
+}
